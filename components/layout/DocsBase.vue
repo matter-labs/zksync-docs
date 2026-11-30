@@ -67,7 +67,7 @@ const breadcrumb = computed(() => {
         </template>
       </UPageHeader>
 
-      <LayoutEraDeprecationBanner />
+      <LayoutEraVmRetirementBanner />
 
       <UPageBody prose>
         <ContentRenderer

@@ -19,27 +19,17 @@ const visible = computed(() => {
     icon="i-heroicons-exclamation-triangle"
     color="amber"
     variant="subtle"
-    title="The ZKsync Era documentation is deprecated"
+    title="The EraVM execution environment is going to be retired"
   >
     <template #description>
-      The ZKsync Era and EraVM documentation is no longer maintained. New ZKsync chains, including Prividium chains, run
-      on ZKsync OS instead of EraVM. For more information, see the
+      Within the next six months, chains running EraVM will begin a transition. EraVM's successor is ZKsync Atlas, and
+      all new protocol development happens there. For EraVM, that means security maintenance. Read more in
       <NuxtLink
         to="https://www.zksync.io/blog/eravm-security-update"
         class="font-semibold underline"
-        >EraVM security update</NuxtLink
-      >. For current documentation, see
-      <NuxtLink
-        to="/zksync-network/zksync-os"
-        class="font-semibold underline"
-        >ZKsync OS</NuxtLink
+        >Hardening EraVM: New Security Measures and the Transition Ahead</NuxtLink
       >
-      and the
-      <NuxtLink
-        to="https://docs.prividium.zksync.io/"
-        class="font-semibold underline"
-        >Prividium documentation</NuxtLink
-      >.
+      (published Sep 4, 2026).
     </template>
   </UAlert>
 </template>
