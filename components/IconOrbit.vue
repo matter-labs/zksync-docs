@@ -133,13 +133,6 @@
           <li class="black-hole bg-white dark:bg-black" />
           <li>
             <img
-              src="/logos/genlayer.jpg"
-              class="orbit-icon"
-              alt="GenLayer"
-            />
-          </li>
-          <li>
-            <img
               src="https://www.zksync.io/ecosystem/heurist.png"
               class="orbit-icon"
               alt="Heurist"
@@ -399,15 +392,11 @@ ul[class^='ring'] li:not(.black-hole) {
 }
 
 .ring-3 > *:nth-of-type(2) {
-  transform: rotate(253.3333333333deg) translate(9em) rotate(-253.3333333333deg);
+  transform: rotate(200deg) translate(9em) rotate(-200deg);
 }
 
 .ring-3 > *:nth-of-type(3) {
   transform: rotate(380deg) translate(9em) rotate(-380deg);
-}
-
-.ring-3 > *:nth-of-type(4) {
-  transform: rotate(506.6666666667deg) translate(9em) rotate(-506.6666666667deg);
 }
 
 ul[class^='ring'] {
