@@ -67,6 +67,8 @@ const breadcrumb = computed(() => {
         </template>
       </UPageHeader>
 
+      <LayoutEraVmRetirementBanner />
+
       <UPageBody prose>
         <ContentRenderer
           v-if="page.body"
