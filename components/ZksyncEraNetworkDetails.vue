@@ -161,7 +161,7 @@ const eraTestnetDetails: NetworkDetail[] = [
 
 const testnetDetails: NetworkDetail[] = [
   { property: 'Network Name', value: 'ZKsync Era Sepolia', isCode: true },
-  { property: 'Status', value: 'Deprecated, shutdown date TBD' },
+  { property: 'Status', value: 'Deprecated, shutdown date December 11, 2026' },
   { property: 'RPC URL', value: 'https://sepolia.era.zksync.dev', isCopyable: true },
   { property: 'WebSocket URL', value: 'wss://sepolia.era.zksync.dev/ws', isCopyable: true },
   { property: 'Chain ID', value: '300', isCode: true },
