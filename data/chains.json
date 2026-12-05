@@ -66,17 +66,6 @@
     "dataAvailability": "NoDA"
   },
   {
-    "name": "GenLayer Testnet",
-    "chainId": 4221,
-    "icon": "/logos/genlayer.jpg",
-    "isTestnet": true,
-    "documentationURL": "https://genlayer.com",
-    "explorerURL": "https://genlayer-testnet.explorer.caldera.xyz",
-    "baseToken": "GEN",
-    "pubdataMode": "Validium",
-    "dataAvailability": "NoDA"
-  },
-  {
     "name": "GRVT Mainnet",
     "chainId": 325,
     "icon": "https://www.zksync.io/ecosystem/grvt.png",
@@ -258,12 +247,23 @@
     "dataAvailability": "Ethereum"
   },
   {
-    "name": "ZKsync Era Sepolia",
+    "name": "ZKsync Era Sepolia (deprecated, shutdown date Dec 11, 2026)",
     "chainId": 300,
     "icon": "https://www.zksync.io/ecosystem/era.png",
     "isTestnet": true,
     "documentationURL": "/zksync-network/environment/zksync-era",
     "explorerURL": "https://sepolia.explorer.zksync.io",
+    "baseToken": "ETH",
+    "pubdataMode": "Rollup",
+    "dataAvailability": "Ethereum"
+  },
+  {
+    "name": "ZKsync Era Testnet",
+    "chainId": 312,
+    "icon": "https://www.zksync.io/ecosystem/era.png",
+    "isTestnet": true,
+    "documentationURL": "/zksync-network/zksync-era/network-details",
+    "explorerURL": "https://block-explorer.zksync-era-testnet.zksync.dev",
     "baseToken": "ETH",
     "pubdataMode": "Rollup",
     "dataAvailability": "Ethereum"
