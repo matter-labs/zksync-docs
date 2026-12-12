@@ -622,8 +622,8 @@
         "type": 301
       },
       {
-        "source": "/zksync-protocol/gateway/overview",
-        "destination": "/zksync-protocol/gateway",
+        "source": "/zksync-protocol/gateway{,/**}",
+        "destination": "/zksync-protocol",
         "type": 301
       },
       {
