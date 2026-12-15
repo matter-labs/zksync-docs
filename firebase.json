@@ -77,8 +77,43 @@
     ],
     "redirects": [
       {
-        "source": "/zk-stack/prividium{,/}",
-        "destination": "/zk-stack/prividium/overview",
+        "source": "/zk-stack/prividium/architecture",
+        "destination": "https://docs.prividium.com/getting-started/introduction/prividium-architecture",
+        "type": 301
+      },
+      {
+        "source": "/zk-stack/prividium/deployment",
+        "destination": "https://docs.prividium.com/getting-started/introduction/prividium-architecture",
+        "type": 301
+      },
+      {
+        "source": "/zk-stack/prividium/proxy",
+        "destination": "https://docs.prividium.com/rpc/per-user-rpc",
+        "type": 301
+      },
+      {
+        "source": "/zk-stack/prividium/administration-user-management",
+        "destination": "https://docs.prividium.com/configuring/users/managing-users",
+        "type": 301
+      },
+      {
+        "source": "/zk-stack/prividium/permissions-overview",
+        "destination": "https://docs.prividium.com/configuring/contracts/permissions",
+        "type": 301
+      },
+      {
+        "source": "/zk-stack/prividium/sdk",
+        "destination": "https://docs.prividium.com/developers/applications/building-web-applications",
+        "type": 301
+      },
+      {
+        "source": "/zk-stack/prividium/developer-considerations",
+        "destination": "https://docs.prividium.com/developers/applications/building-web-applications",
+        "type": 301
+      },
+      {
+        "source": "/zk-stack/prividium{,/**}",
+        "destination": "https://docs.prividium.com/getting-started",
         "type": 301
       },
       {
@@ -734,16 +769,6 @@
       {
         "source": "/zksync-network/zksync-era/ecosystem/:path*",
         "destination": "/zksync-network/zksync-era/ecosystem",
-        "type": 301
-      },
-      {
-        "source": "/zk-stack/prividium/run-prividium-chain",
-        "destination": "/zk-stack/prividium/overview",
-        "type": 301
-      },
-      {
-        "source": "/zk-stack/prividium/config/:path*",
-        "destination": "/zk-stack/prividium/overview",
         "type": 301
       }
     ]
