@@ -53,14 +53,10 @@
     </div>
 
     <!-- Testnet Details -->
-    <div
-      v-for="(rows, index) in testnetTables"
-      :key="index"
-      class="not-prose overflow-x-auto"
-    >
+    <div class="not-prose overflow-x-auto">
       <UTable
         :columns="columns"
-        :rows="rows"
+        :rows="props.showzksyncos ? zksyncOSTestnetDetails : testnetDetails"
         class="min-w-full divide-y divide-gray-200 rounded-lg border border-gray-200 dark:divide-gray-700 dark:border-gray-700"
         :ui="{
           table: 'w-full table-auto',
@@ -145,7 +141,7 @@ const mainnetDetails: NetworkDetail[] = [
   },
 ];
 
-const eraTestnetDetails: NetworkDetail[] = [
+const testnetDetails: NetworkDetail[] = [
   { property: 'Network Name', value: 'ZKsync Era Testnet', isCode: true },
   { property: 'RPC URL', value: 'https://rpc.zksync-era-testnet.zksync.dev', isCopyable: true },
   { property: 'WebSocket URL', value: 'wss://rpc.zksync-era-testnet.zksync.dev/ws', isCopyable: true },
@@ -155,21 +151,6 @@ const eraTestnetDetails: NetworkDetail[] = [
   {
     property: 'Explorer Verification API',
     value: 'https://explorer-api.zksync-era-testnet.zksync.dev/contract_verification',
-    isCopyable: true,
-  },
-];
-
-const testnetDetails: NetworkDetail[] = [
-  { property: 'Network Name', value: 'ZKsync Era Sepolia', isCode: true },
-  { property: 'Status', value: 'Deprecated, shutdown date December 11, 2026' },
-  { property: 'RPC URL', value: 'https://sepolia.era.zksync.dev', isCopyable: true },
-  { property: 'WebSocket URL', value: 'wss://sepolia.era.zksync.dev/ws', isCopyable: true },
-  { property: 'Chain ID', value: '300', isCode: true },
-  { property: 'Currency Symbol', value: 'ETH', isCode: true },
-  { property: 'Block Explorer URL', value: 'https://sepolia.explorer.zksync.io', isLink: true },
-  {
-    property: 'Explorer Verification API',
-    value: 'https://explorer.sepolia.era.zksync.dev/contract_verification',
     isCopyable: true,
   },
 ];
@@ -191,8 +172,4 @@ const zksyncOSTestnetDetails: NetworkDetail[] = [
     isCopyable: true,
   },
 ];
-
-const testnetTables = computed(() =>
-  props.showzksyncos ? [zksyncOSTestnetDetails] : [eraTestnetDetails, testnetDetails]
-);
 </script>

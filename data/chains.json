@@ -247,17 +247,6 @@
     "dataAvailability": "Ethereum"
   },
   {
-    "name": "ZKsync Era Sepolia (deprecated, shutdown date Dec 11, 2026)",
-    "chainId": 300,
-    "icon": "https://www.zksync.io/ecosystem/era.png",
-    "isTestnet": true,
-    "documentationURL": "/zksync-network/environment/zksync-era",
-    "explorerURL": "https://sepolia.explorer.zksync.io",
-    "baseToken": "ETH",
-    "pubdataMode": "Rollup",
-    "dataAvailability": "Ethereum"
-  },
-  {
     "name": "ZKsync Era Testnet",
     "chainId": 312,
     "icon": "https://www.zksync.io/ecosystem/era.png",
