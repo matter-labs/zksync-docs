@@ -88,7 +88,7 @@
       },
       {
         "source": "/zk-stack/prividium/proxy",
-        "destination": "https://docs.prividium.com/rpc/per-user-rpc",
+        "destination": "https://docs.prividium.com/rpc/rpc-support",
         "type": 301
       },
       {
@@ -109,6 +109,16 @@
       {
         "source": "/zk-stack/prividium/developer-considerations",
         "destination": "https://docs.prividium.com/developers/applications/building-web-applications",
+        "type": 301
+      },
+      {
+        "source": "/zk-stack/prividium/overview",
+        "destination": "https://docs.prividium.com/getting-started/introduction/prividium-architecture",
+        "type": 301
+      },
+      {
+        "source": "/zk-stack/prividium/features",
+        "destination": "https://docs.prividium.com/getting-started/introduction/prividium-architecture",
         "type": 301
       },
       {
