@@ -1,7 +1,7 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   extends: ['@matterlabs/docs-nuxt-template'],
-  modules: ['nuxt-gtag', '@vite-pwa/nuxt'],
+  modules: ['@vite-pwa/nuxt'],
   site: {
     name: 'ZKsync Docs',
     url: process.env.NUXT_SITE_ENV === 'production' ? 'https://docs.zksync.io' : 'https://staging-docs.zksync.io',
@@ -121,16 +121,4 @@ export default defineNuxtConfig({
       ],
     },
   },
-  $production:
-    process.env.NUXT_SITE_ENV === 'production'
-      ? {
-          gtag: {
-            id: 'G-ELFWXSL45V',
-          },
-        }
-      : {
-          gtag: {
-            enabled: false,
-          },
-        },
 });
