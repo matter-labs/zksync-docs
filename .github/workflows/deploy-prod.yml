@@ -2,6 +2,7 @@ name: "deploy 🚀"
 on:
   push:
     branches: [main]
+  workflow_dispatch:
 
 env:
   NUXT_SITE_ENV: production # used for NuxtSEO to disable things like indexing on staging
