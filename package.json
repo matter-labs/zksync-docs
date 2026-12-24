@@ -23,9 +23,9 @@
   },
   "dependencies": {
     "@matterlabs/docs-nuxt-template": "2.12.3",
-    "@tsparticles/slim": "3.5.0",
-    "@tsparticles/vue3": "3.0.1",
-    "@vite-pwa/nuxt": "0.10.5",
+    "@tsparticles/slim": "4.6.0",
+    "@tsparticles/vue3": "4.6.0",
+    "@vite-pwa/nuxt": "2.0.5",
     "rehype-katex": "7.0.1",
     "remark-math": "6.0.0"
   },
